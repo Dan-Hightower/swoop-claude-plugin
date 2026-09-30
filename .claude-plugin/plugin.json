@@ -1,6 +1,6 @@
 {
 	"name": "swoop",
-	"version": "1.0.5",
+	"version": "1.0.6",
 	"description": "Review monitored market conversations, prepare evidence-based replies, and organize your Swoop inbox from Claude.",
 	"license": "MIT",
 	"author": {
@@ -9,7 +9,7 @@
 		"url": "https://getswoop.ai"
 	},
 	"homepage": "https://getswoop.ai/docs/claude",
-	"repository": "https://github.com/Dan-Hightower/Swoop",
+	"repository": "https://github.com/Dan-Hightower/swoop-claude-plugin",
 	"keywords": [
 		"social-listening",
 		"market-research",
