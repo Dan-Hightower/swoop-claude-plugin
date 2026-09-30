@@ -1,0 +1,6 @@
+{
+	"swoop": {
+		"type": "http",
+		"url": "https://getswoop.ai/api/plugin/mcp"
+	}
+}
