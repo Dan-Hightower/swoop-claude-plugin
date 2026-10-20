@@ -36,6 +36,10 @@ The plugin also provides these skills:
 - `/swoop:draft-reply` investigates one conversation and prepares a reply.
 - `/swoop:triage-inbox` proposes and, after confirmation, applies inbox status changes.
 
+## Trial access
+
+New workspaces start with a $1, three-day trial with limited monitoring and AI review. The trial begins after payment is confirmed and does not renew automatically. Connect first, then open the workspace billing link returned by Swoop to pay on the website. Return to Claude to continue setup using the same connection. Existing free trials retain their accepted terms.
+
 ## Safety and data access
 
 Swoop can read the connected workspace's business and writing context, monitored public posts, cached replies, recommendations, drafts, and inbox status. It can save drafts and change inbox statuses only when requested. Saving a draft never publishes it.
