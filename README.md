@@ -38,7 +38,7 @@ The plugin also provides these skills:
 
 ## Trial access
 
-New workspaces start with a $1, three-day trial with limited monitoring and AI review. The trial begins after payment is confirmed and does not renew automatically. Connect first, then open the workspace billing link returned by Swoop to pay on the website. Return to Claude to continue setup using the same connection. Existing free trials retain their accepted terms.
+New workspaces can pay $3 once for a 100-X-post reading trial with author profiles and AI review. Unused posts do not expire. It does not renew automatically. Connect first, then open the workspace billing link returned by Swoop to pay on the website. Return to Claude to continue setup using the same connection. Existing free trials retain their accepted terms.
 
 ## Safety and data access
 
