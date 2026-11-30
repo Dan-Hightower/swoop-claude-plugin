@@ -93,10 +93,12 @@ change must publish and verify the public repository manually.
 
 ## Public X data downloads
 
-Ask Swoop to show its data products, then request an export of public followers,
-following, recent posts, or public List members. `list_data_products` shows prices
-and availability; `request_data_export` creates an unpaid order after you accept
-X's data terms; `list_data_exports` shows statuses. Use the returned Swoop review
-link to pay, prepare, and download the CSV manually. The plugin never charges a
-card or returns full CSV contents. Complete million-account exports, List keyword
-search, and historical Space listener identities are unavailable.
+Ask Swoop to explain export schemas and synthetic samples. `request_data_export`
+checks existing export access for a product, target, and cap; it does not create
+an unpaid order. `list_data_exports` shows existing entitled order statuses and
+authenticated manual web access. If access is missing, Swoop explains the
+limitation and links to an informational options page. That page links onward to
+the website catalog, pricing, and purchase flow. Monitoring plans and one-time
+exports are separate. The plugin never charges a card or returns full CSV
+contents. Complete million-account exports, List keyword search, historical
+Spaces audiences, and all-time post history are unavailable.
