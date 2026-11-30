@@ -93,7 +93,7 @@ change must publish and verify the public repository manually.
 
 ## Public X data downloads
 
-Ask Swoop to explain export schemas and synthetic samples. `request_data_export`
+Ask Swoop to explain export schemas and synthetic samples. `check_data_export_access`
 checks existing export access for a product, target, and cap; it does not create
 an unpaid order. `list_data_exports` shows existing entitled order statuses and
 authenticated manual web access. If access is missing, Swoop explains the

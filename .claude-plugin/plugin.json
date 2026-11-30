@@ -1,6 +1,6 @@
 {
 	"name": "swoop",
-	"version": "1.0.11",
+	"version": "1.0.12",
 	"description": "The only social listening plugin specifically built for X.com (Twitter). Listen to x.com (twitter) for posts and comments that matter most to you. Set keywords and phrases, then Swoop scans X.com for you in near-time. Then Swoop delivers relevant X.com posts to you in Slack, Whatsapp, or in Claude via the plugin.",
 	"license": "MIT",
 	"author": {
