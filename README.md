@@ -90,3 +90,13 @@ back into the application repository. A release is incomplete until both
 repositories have been updated and the equality check passes. Do not rely on
 GitHub Actions for this synchronization; the maintainer or agent making the
 change must publish and verify the public repository manually.
+
+## Public X data downloads
+
+Ask Swoop to show its data products, then request an export of public followers,
+following, recent posts, or public List members. `list_data_products` shows prices
+and availability; `request_data_export` creates an unpaid order after you accept
+X's data terms; `list_data_exports` shows statuses. Use the returned Swoop review
+link to pay, prepare, and download the CSV manually. The plugin never charges a
+card or returns full CSV contents. Complete million-account exports, List keyword
+search, and historical Space listener identities are unavailable.
